@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=600&lines=Yesterday+is+history%2C+tomorrow+is+a+mystery%2C;but+today+is+a+gift.+That+is+why+it+is+called+the+present.;%E2%80%94+Master+Oogway)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=600&lines=Yesterday+is+history%2C+tomorrow+is+a+mystery%2C;but+today+is+a+gift.;That+is+why+it+is+called+the+present.;%E2%80%94+Master+Oogway)](https://git.io/typing-svg)
 
 # Hey, I'm Khairul 👋
 
