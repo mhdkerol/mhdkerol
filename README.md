@@ -3,7 +3,7 @@
 # Hey, I'm Khairul 👋
 
 # 💫 About Me:
-Data professional with a background in analytics — covering analysis, data management, reporting, and dashboarding. Now taking that foundation deeper into data and analytics engineering. There's something satisfying about taking raw, messy data and turning it into clean, structured models that stakeholders can actually trust and use. Currently focused on leveling up with dbt and Databricks.
+Data professional with a background in analytics — covering analysis, data management, reporting, and dashboarding. Now taking that foundation deeper into data and analytics engineering. There's something satisfying about taking raw, messy data and turning it into clean, structured models that stakeholders can actually trust and use. Currently focused on leveling up with dbt and bigquery.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mhdkhairul)
@@ -18,4 +18,3 @@ Data professional with a background in analytics — covering analysis, data man
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Looker](https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=looker&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
