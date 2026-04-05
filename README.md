@@ -1,4 +1,3 @@
-# Hey, I'm Khairul 👋
 # 💫 About Me:
 Data professional with a background in analytics — covering analysis, data management, reporting, and dashboarding. Now taking that foundation deeper into data and analytics engineering. There's something satisfying about taking raw, messy data and turning it into clean, structured models that stakeholders can actually trust and use. Currently focused on leveling up with dbt and bigquery.
 
